@@ -1,4 +1,4 @@
-# 🚀 RssBot Platform Documentation
+[# 🚀 RssBot Platform Documentation
 
 **The world's most advanced hybrid microservices platform for Telegram RSS bots**
 
@@ -260,3 +260,4 @@ curl http://localhost:8004/admin/metrics
 5. **🚀 [Deploy to Production](Production)** - Scale your platform
 
 **Welcome to the future of RSS bot platforms! 🌟**
+](https://raw.githubusercontent.com/EvolveBeyond/RssBot/refs/heads/main/wiki/Home.md)
